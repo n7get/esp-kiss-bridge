@@ -1,0 +1,4 @@
+dependencies:
+  idf: ">=5.0.0"
+  esp-ax25:
+    git: "git@github.com:n7get/esp-ax25.git"
